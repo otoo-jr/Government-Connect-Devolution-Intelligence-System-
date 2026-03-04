@@ -1,0 +1,7 @@
+field_name,data_type,description,required,format,example_value
+record_id,string,Unique identifier for record,true,REC###,REC001
+date,date,Date of record creation,true,YYYY-MM-DD,2024-01-15
+category,string,Type of record,true,enum,service_request
+description,string,Detailed description,true,text,Service request details
+location,string,Geographic location,false,text,Ward Center
+status,string,Current status,true,enum,pending

@@ -1,0 +1,51 @@
+request_id,citizen_id,county,ward,department,service_type,category,description,channel,language,status,priority,created_at,resolved_at,resolution_time_hours,satisfaction_score,assigned_officer
+REQ001,CIT001,Nairobi,Westlands,Health,complaint,Hospital Services,Long waiting times at Kenyatta National Hospital,mobile_app,English,resolved,high,2024-01-15 08:30:00,2024-01-16 14:00:00,29.5,4,OFF001
+REQ002,CIT002,Mombasa,Nyali,Water,complaint,Water Supply,No water supply for 3 days in Nyali estate,whatsapp,Swahili,resolved,critical,2024-01-15 09:00:00,2024-01-15 18:00:00,9,5,OFF002
+REQ003,CIT003,Kisumu,Kisumu Central,Roads,complaint,Road Maintenance,Potholes on Oginga Odinga Street causing accidents,mobile_app,Dholuo,in_progress,high,2024-01-15 10:00:00,,,,OFF003
+REQ004,CIT004,Nakuru,Nakuru Town East,Licensing,application,Business License,Application for new restaurant business license,ussd,English,pending,medium,2024-01-15 11:00:00,,,3,OFF004
+REQ005,CIT005,Kiambu,Ruiru,Garbage,complaint,Waste Collection,Garbage not collected for 2 weeks in Ruiru town,voice_call,Kikuyu,resolved,high,2024-01-14 08:00:00,2024-01-15 10:00:00,26,4,OFF005
+REQ006,CIT006,Machakos,Machakos Town,Electricity,complaint,Power Outage,Frequent power outages affecting businesses,mobile_app,Kamba,in_progress,critical,2024-01-15 12:00:00,,,,OFF006
+REQ007,CIT007,Uasin Gishu,Eldoret North,Health,inquiry,Health Services,Information about free maternal health services,whatsapp,Kalenjin,resolved,low,2024-01-15 13:00:00,2024-01-15 13:30:00,0.5,5,OFF007
+REQ008,CIT008,Kakamega,Lurambi,Education,complaint,School Infrastructure,Leaking roof at Kakamega Primary School,mobile_app,Luhya,pending,high,2024-01-15 14:00:00,,,,OFF008
+REQ009,CIT009,Nyeri,Nyeri Town,Water,complaint,Water Quality,Brown water coming from taps in Nyeri town,voice_call,Kikuyu,resolved,critical,2024-01-14 07:00:00,2024-01-14 16:00:00,9,4,OFF009
+REQ010,CIT010,Meru,Imenti North,Agriculture,inquiry,Farming Support,Need information on subsidized fertilizers,ussd,Meru,resolved,medium,2024-01-15 15:00:00,2024-01-15 16:00:00,1,5,OFF010
+REQ011,CIT011,Nairobi,Embakasi,Security,complaint,Crime Report,Increased theft cases in Embakasi South,mobile_app,English,in_progress,critical,2024-01-15 16:00:00,,,,OFF011
+REQ012,CIT012,Homa Bay,Homa Bay Town,Health,complaint,Medical Supplies,Shortage of drugs at Homa Bay County Hospital,whatsapp,Dholuo,pending,critical,2024-01-15 17:00:00,,,,OFF012
+REQ013,CIT013,Kilifi,Malindi,Tourism,inquiry,Permits,Process for beach operator permit,mobile_app,Swahili,resolved,low,2024-01-15 18:00:00,2024-01-15 19:00:00,1,5,OFF013
+REQ014,CIT014,Bungoma,Kanduyi,Roads,complaint,Road Construction,Incomplete road construction causing dust,voice_call,Luhya,in_progress,medium,2024-01-14 09:00:00,,,,OFF014
+REQ015,CIT015,Trans Nzoia,Kitale Town,Market,application,Market Stall,Application for market stall allocation,ussd,Swahili,pending,medium,2024-01-15 08:00:00,,,,OFF015
+REQ016,CIT016,Nairobi,Langata,Garbage,complaint,Illegal Dumping,Illegal garbage dumping near Langata cemetery,mobile_app,English,resolved,high,2024-01-13 10:00:00,2024-01-14 12:00:00,26,3,OFF016
+REQ017,CIT017,Kisii,Kisii Central,Health,complaint,Staff Conduct,Rude treatment by nurse at Kisii Hospital,whatsapp,Kisii,resolved,medium,2024-01-15 09:30:00,2024-01-16 10:00:00,24.5,4,OFF017
+REQ018,CIT018,Siaya,Siaya Township,Water,complaint,Billing Issues,Overcharged water bill for December,mobile_app,Dholuo,in_progress,medium,2024-01-15 11:30:00,,,,OFF018
+REQ019,CIT019,Migori,Suna East,Electricity,complaint,Street Lights,Street lights not working in Migori town,voice_call,Dholuo,pending,medium,2024-01-15 12:30:00,,,,OFF019
+REQ020,CIT020,Narok,Narok Town,Land,inquiry,Title Deed,Process for obtaining land title deed,ussd,Maasai,resolved,low,2024-01-15 13:30:00,2024-01-15 14:30:00,1,5,OFF020
+REQ021,CIT021,Garissa,Garissa Township,Health,complaint,Ambulance Services,No ambulance available during emergency,mobile_app,Somali,escalated,critical,2024-01-15 14:30:00,,,,OFF021
+REQ022,CIT022,Turkana,Lodwar,Water,complaint,Borehole Repair,Community borehole broken for 1 month,whatsapp,Turkana,in_progress,critical,2024-01-14 08:30:00,,,,OFF022
+REQ023,CIT023,Wajir,Wajir Township,Education,complaint,Teacher Shortage,Only 2 teachers for 300 students at Wajir Primary,voice_call,Somali,pending,high,2024-01-15 15:30:00,,,,OFF023
+REQ024,CIT024,Mandera,Mandera Township,Security,complaint,Border Security,Concerns about cross-border movement,mobile_app,Somali,in_progress,critical,2024-01-15 16:30:00,,,,OFF024
+REQ025,CIT025,Marsabit,Marsabit Central,Health,inquiry,Vaccination,Schedule for child vaccination program,ussd,Borana,resolved,medium,2024-01-15 17:30:00,2024-01-15 18:00:00,0.5,5,OFF025
+REQ026,CIT026,Isiolo,Isiolo Township,Roads,complaint,Dust Control,Excessive dust from unpaved roads,mobile_app,Swahili,pending,medium,2024-01-15 08:15:00,,,,OFF026
+REQ027,CIT027,Tharaka Nithi,Chuka Town,Agriculture,complaint,Pest Control,Locust invasion destroying crops,whatsapp,Meru,escalated,critical,2024-01-14 07:15:00,,,,OFF027
+REQ028,CIT028,Embu,Embu Town,Licensing,application,Liquor License,Application for bar liquor license renewal,mobile_app,Embu,in_progress,medium,2024-01-15 09:15:00,,,,OFF028
+REQ029,CIT029,Kitui,Kitui Central,Water,complaint,Dam Maintenance,Kitui dam water level critically low,voice_call,Kamba,in_progress,high,2024-01-15 10:15:00,,,,OFF029
+REQ030,CIT030,Makueni,Wote,Health,complaint,Maternity Services,Only 1 midwife at Makueni County Hospital,mobile_app,Kamba,pending,critical,2024-01-15 11:15:00,,,,OFF030
+REQ031,CIT031,Nyandarua,Ol Kalou,Roads,complaint,Bridge Repair,Ol Kalou bridge damaged by floods,whatsapp,Kikuyu,escalated,critical,2024-01-13 12:15:00,,,,OFF031
+REQ032,CIT032,Laikipia,Nanyuki,Security,complaint,Wildlife Conflict,Elephants destroying farms in Nanyuki,mobile_app,English,in_progress,high,2024-01-15 13:15:00,,,,OFF032
+REQ033,CIT033,Samburu,Maralal,Health,inquiry,Mobile Clinic,Schedule for mobile health clinic,ussd,Samburu,resolved,low,2024-01-15 14:15:00,2024-01-15 14:45:00,0.5,5,OFF033
+REQ034,CIT034,West Pokot,Kapenguria,Education,complaint,School Feeding,School feeding program stopped at Kapenguria Primary,voice_call,Pokot,pending,high,2024-01-15 15:15:00,,,,OFF034
+REQ035,CIT035,Baringo,Kabarnet,Water,complaint,Pipeline Burst,Major water pipeline burst in Kabarnet,mobile_app,Kalenjin,resolved,critical,2024-01-14 16:15:00,2024-01-15 08:00:00,15.75,4,OFF035
+REQ036,CIT036,Elgeyo Marakwet,Iten,Roads,complaint,Landslide,Road blocked by landslide near Iten,whatsapp,Kalenjin,in_progress,critical,2024-01-15 06:15:00,,,,OFF036
+REQ037,CIT037,Nandi,Kapsabet,Agriculture,inquiry,Coffee Farming,Registration for coffee farmers cooperative,mobile_app,Kalenjin,resolved,low,2024-01-15 07:15:00,2024-01-15 09:00:00,1.75,5,OFF037
+REQ038,CIT038,Bomet,Bomet Town,Health,complaint,Drug Shortage,ARV drugs out of stock at Bomet Hospital,voice_call,Kalenjin,escalated,critical,2024-01-15 08:45:00,,,,OFF038
+REQ039,CIT039,Kericho,Kericho Town,Garbage,complaint,Industrial Waste,Tea factory dumping waste in river,mobile_app,Kalenjin,in_progress,high,2024-01-15 09:45:00,,,,OFF039
+REQ040,CIT040,Nyamira,Nyamira Town,Education,complaint,Lab Equipment,No science lab equipment at Nyamira High School,whatsapp,Kisii,pending,medium,2024-01-15 10:45:00,,,,OFF040
+REQ041,CIT041,Vihiga,Mbale,Roads,complaint,Drainage,Poor drainage causing flooding in Mbale,mobile_app,Luhya,in_progress,high,2024-01-14 11:45:00,,,,OFF041
+REQ042,CIT042,Busia,Busia Town,Customs,inquiry,Cross Border,Documentation for cross-border trade,ussd,Luhya,resolved,medium,2024-01-15 12:45:00,2024-01-15 13:30:00,0.75,5,OFF042
+REQ043,CIT043,Taita Taveta,Voi,Wildlife,complaint,Poaching,Suspected poaching activity near Tsavo,mobile_app,Taita,escalated,critical,2024-01-15 13:45:00,,,,OFF043
+REQ044,CIT044,Kwale,Kwale Town,Health,complaint,Malaria Outbreak,Increased malaria cases in Kwale,voice_call,Digo,in_progress,critical,2024-01-15 14:45:00,,,,OFF044
+REQ045,CIT045,Tana River,Hola,Water,complaint,Flood Damage,Floods destroyed water infrastructure,mobile_app,Pokomo,escalated,critical,2024-01-14 15:45:00,,,,OFF045
+REQ046,CIT046,Lamu,Lamu Town,Tourism,complaint,Beach Pollution,Plastic pollution on Lamu beach,whatsapp,Swahili,in_progress,medium,2024-01-15 16:45:00,,,,OFF046
+REQ047,CIT047,Kajiado,Kajiado Town,Land,complaint,Land Grabbing,Illegal land allocation in Kajiado,mobile_app,Maasai,pending,high,2024-01-15 17:45:00,,,,OFF047
+REQ048,CIT048,Murang'a,Murang'a Town,Agriculture,complaint,Coffee Prices,Low coffee prices affecting farmers,voice_call,Kikuyu,in_progress,medium,2024-01-15 18:45:00,,,,OFF048
+REQ049,CIT049,Kirinyaga,Kerugoya,Water,complaint,Irrigation,Irrigation canals blocked by debris,mobile_app,Kikuyu,pending,medium,2024-01-15 07:00:00,,,,OFF049
+REQ050,CIT050,Nairobi,CBD,Licensing,application,Hawker Permit,Application for hawker trading permit,ussd,Swahili,in_progress,low,2024-01-15 08:00:00,,,,OFF050

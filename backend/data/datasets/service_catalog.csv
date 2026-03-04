@@ -1,0 +1,31 @@
+service_id,county,department,service_name,service_category,description,required_documents,fee_ksh,processing_days,channel_available,status
+SVC001,All,Revenue,Daily Parking,Parking,Daily parking fee payment,Vehicle registration,200,instant,mobile_app|ussd|whatsapp,active
+SVC002,All,Revenue,Monthly Parking,Parking,Monthly parking permit,Vehicle registration|ID copy,5000,1,mobile_app|bank,active
+SVC003,All,Revenue,Market Stall Daily,Market Fee,Daily market stall fee,None,100,instant,mobile_app|ussd|cash,active
+SVC004,All,Revenue,Market Stall Monthly,Market Fee,Monthly market stall allocation,ID copy|Application form,2500,3,mobile_app|office,active
+SVC005,All,Revenue,Single Business Permit,Business License,Annual business permit,ID copy|KRA PIN|Business registration,15000,7,mobile_app|office,active
+SVC006,All,Revenue,Restaurant License,Business License,Restaurant operating license,Health certificate|Fire safety|ID,25000,14,office,active
+SVC007,All,Revenue,Liquor License,Business License,Liquor selling permit,Police clearance|Health cert|ID,50000,21,office,active
+SVC008,All,Revenue,Hawker Permit,Business License,Street vendor permit,ID copy|Photo,2000,3,mobile_app|office,active
+SVC009,All,Environment,Garbage Collection,Waste Management,Report uncollected garbage,None,0,24,mobile_app|whatsapp|ussd,active
+SVC010,All,Environment,Illegal Dumping Report,Waste Management,Report illegal waste dumping,Location details|Photo,0,48,mobile_app|whatsapp,active
+SVC011,All,Public Works,Pothole Report,Road Maintenance,Report road potholes,Location|Photo,0,72,mobile_app|whatsapp,active
+SVC012,All,Public Works,Street Light Repair,Infrastructure,Report faulty street lights,Location|Pole number,0,48,mobile_app|whatsapp|ussd,active
+SVC013,All,Public Works,Drainage Issue,Infrastructure,Report blocked drainage,Location|Photo,0,72,mobile_app|whatsapp,active
+SVC014,All,Water,Water Supply Issue,Water Services,Report no water supply,Account number|Location,0,24,mobile_app|whatsapp|voice,active
+SVC015,All,Water,Pipe Burst Report,Water Services,Report burst water pipes,Location,0,4,mobile_app|whatsapp|voice,active
+SVC016,All,Water,Water Billing Inquiry,Water Services,Query water bills,Account number,0,instant,mobile_app|ussd,active
+SVC017,All,Health,Hospital Complaint,Health Services,Complaint about hospital services,Hospital name|Details,0,48,mobile_app|whatsapp,active
+SVC018,All,Health,Vaccination Schedule,Health Services,Get vaccination information,Child details,0,instant,mobile_app|ussd,active
+SVC019,All,Health,Ambulance Request,Emergency,Request emergency ambulance,Location|Patient details,0,instant,voice|mobile_app,active
+SVC020,All,Education,Bursary Application,Education,Apply for education bursary,School admission|ID|Results,0,30,office|mobile_app,active
+SVC021,All,Security,Crime Report,Security,Report criminal activity,Location|Details,0,instant,voice|mobile_app,active
+SVC022,All,Security,Corruption Report,Anti-Corruption,Report corruption cases,Evidence|Details,0,48,mobile_app|voice,active
+SVC023,All,Land,Title Deed Inquiry,Land Services,Query title deed status,Land reference,0,instant,mobile_app|office,active
+SVC024,All,Land,Land Rate Payment,Land Services,Pay annual land rates,Land reference,varies,instant,mobile_app|bank,active
+SVC025,Coastal,Tourism,Beach Operator Permit,Tourism,Beach business permit,ID|Business cert,10000,14,office,active
+SVC026,Fishing Counties,Fisheries,Fishing License,Fisheries,Annual fishing license,ID|Boat registration,3000,7,mobile_app|office,active
+SVC027,All,Revenue,Cess Payment,Agricultural,Agricultural produce cess,Produce details,varies,instant,mobile_app|cash,active
+SVC028,Border Counties,Customs,Cross Border Permit,Trade,Cross border trading permit,ID|Business cert,8000,7,office,active
+SVC029,All,Helpdesk,General Inquiry,Information,General information request,None,0,instant,mobile_app|ussd|whatsapp|voice,active
+SVC030,All,Helpdesk,Case Status Check,Tracking,Track request status,Case number,0,instant,mobile_app|ussd,active

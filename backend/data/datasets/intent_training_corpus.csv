@@ -1,0 +1,101 @@
+phrase_id,language,phrase,intent,service_id,confidence_weight,source
+INT001,en,I want to pay for parking,pay_parking,SVC001,1.0,manual
+INT002,en,Pay my parking fee,pay_parking,SVC001,1.0,manual
+INT003,en,Parking payment,pay_parking,SVC001,1.0,manual
+INT004,en,Pay for my car,pay_parking,SVC001,0.8,manual
+INT005,en,How much is parking,pay_parking,SVC001,0.9,manual
+INT006,sw,Nataka kulipa parking,pay_parking,SVC001,1.0,manual
+INT007,sw,Lipa maegesho,pay_parking,SVC001,1.0,manual
+INT008,sw,Kulipa gari,pay_parking,SVC001,0.9,manual
+INT009,sw,Bei ya parking ni ngapi,pay_parking,SVC001,0.9,manual
+INT010,luo,Adwaro chulo parking,pay_parking,SVC001,1.0,manual
+INT011,luo,Chulo gari,pay_parking,SVC001,1.0,manual
+INT012,luo,Chulo maegesho,pay_parking,SVC001,1.0,manual
+INT013,kikuyu,Ndeenda kuriha parking,pay_parking,SVC001,1.0,manual
+INT014,kikuyu,Riha gari,pay_parking,SVC001,1.0,manual
+INT015,en,Pay market fees,pay_market_fee,SVC003,1.0,manual
+INT016,en,Market stall payment,pay_market_fee,SVC003,1.0,manual
+INT017,en,I want to pay for my stall,pay_market_fee,SVC003,1.0,manual
+INT018,sw,Lipa soko,pay_market_fee,SVC003,1.0,manual
+INT019,sw,Kulipa biashara ya soko,pay_market_fee,SVC003,1.0,manual
+INT020,sw,Ada ya soko,pay_market_fee,SVC003,0.9,manual
+INT021,luo,Chulo soko,pay_market_fee,SVC003,1.0,manual
+INT022,luo,Adwaro chulo soko,pay_market_fee,SVC003,1.0,manual
+INT023,kikuyu,Riha thoko,pay_market_fee,SVC003,1.0,manual
+INT024,en,I need a business license,business_license,SVC005,1.0,manual
+INT025,en,Apply for business permit,business_license,SVC005,1.0,manual
+INT026,en,How to get a trading license,business_license,SVC005,0.9,manual
+INT027,sw,Nataka leseni ya biashara,business_license,SVC005,1.0,manual
+INT028,sw,Ombi la leseni,business_license,SVC005,1.0,manual
+INT029,luo,Adwaro licence mar ohala,business_license,SVC005,1.0,manual
+INT030,luo,Chulo licence,business_license,SVC005,1.0,manual
+INT031,kikuyu,Ndeenda leseni ya biashara,business_license,SVC005,1.0,manual
+INT032,en,Report garbage,report_garbage,SVC009,1.0,manual
+INT033,en,Garbage not collected,report_garbage,SVC009,1.0,manual
+INT034,en,There is trash everywhere,report_garbage,SVC009,0.9,manual
+INT035,en,Rubbish dump,report_garbage,SVC009,0.8,manual
+INT036,sw,Ripoti takataka,report_garbage,SVC009,1.0,manual
+INT037,sw,Takataka haijachukuliwa,report_garbage,SVC009,1.0,manual
+INT038,sw,Uchafu,report_garbage,SVC009,0.9,manual
+INT039,luo,Ripot yugi,report_garbage,SVC009,1.0,manual
+INT040,luo,Yugi ok oter,report_garbage,SVC009,1.0,manual
+INT041,kikuyu,Ripooti thaara,report_garbage,SVC009,1.0,manual
+INT042,en,Street light not working,report_street_light,SVC012,1.0,manual
+INT043,en,Broken street lamp,report_street_light,SVC012,1.0,manual
+INT044,en,No lights on the street,report_street_light,SVC012,0.9,manual
+INT045,sw,Taa ya barabara haifanyi kazi,report_street_light,SVC012,1.0,manual
+INT046,sw,Taa imeharibika,report_street_light,SVC012,1.0,manual
+INT047,luo,Taya mar yo ok ti,report_street_light,SVC012,1.0,manual
+INT048,en,Pothole on the road,report_road,SVC011,1.0,manual
+INT049,en,Road is damaged,report_road,SVC011,1.0,manual
+INT050,en,Bad road condition,report_road,SVC011,0.9,manual
+INT051,sw,Shimo barabarani,report_road,SVC011,1.0,manual
+INT052,sw,Barabara imeharibika,report_road,SVC011,1.0,manual
+INT053,luo,Bur mar yo,report_road,SVC011,1.0,manual
+INT054,luo,Yo orach,report_road,SVC011,1.0,manual
+INT055,en,No water supply,report_water,SVC014,1.0,manual
+INT056,en,Water pipe burst,report_water,SVC015,1.0,manual
+INT057,en,Water problem,report_water,SVC014,0.9,manual
+INT058,sw,Hakuna maji,report_water,SVC014,1.0,manual
+INT059,sw,Bomba la maji limepasuka,report_water,SVC015,1.0,manual
+INT060,luo,Onge pi,report_water,SVC014,1.0,manual
+INT061,luo,Bomba mar pi obarore,report_water,SVC015,1.0,manual
+INT062,en,I need an ambulance,emergency,SVC019,1.0,manual
+INT063,en,Emergency help,emergency,SVC019,1.0,manual
+INT064,en,Medical emergency,emergency,SVC019,1.0,manual
+INT065,sw,Nataka ambulance,emergency,SVC019,1.0,manual
+INT066,sw,Dharura,emergency,SVC019,1.0,manual
+INT067,luo,Akwawo ambulance,emergency,SVC019,1.0,manual
+INT068,luo,Kony mapiyo,emergency,SVC019,1.0,manual
+INT069,en,Check my case status,track_case,SVC030,1.0,manual
+INT070,en,Where is my request,track_case,SVC030,1.0,manual
+INT071,en,Track my complaint,track_case,SVC030,1.0,manual
+INT072,sw,Angalia hali ya kesi yangu,track_case,SVC030,1.0,manual
+INT073,sw,Ombi langu liko wapi,track_case,SVC030,1.0,manual
+INT074,luo,Neno kesi mara,track_case,SVC030,1.0,manual
+INT075,en,Report corruption,corruption_report,SVC022,1.0,manual
+INT076,en,Someone asked for a bribe,corruption_report,SVC022,1.0,manual
+INT077,sw,Ripoti ufisadi,corruption_report,SVC022,1.0,manual
+INT078,sw,Wameomba hongo,corruption_report,SVC022,1.0,manual
+INT079,luo,Ripot hongo,corruption_report,SVC022,1.0,manual
+INT080,en,Apply for bursary,bursary_scholarship,SVC020,1.0,manual
+INT081,en,School fees help,bursary_scholarship,SVC020,1.0,manual
+INT082,sw,Ombi la bursary,bursary_scholarship,SVC020,1.0,manual
+INT083,sw,Msaada wa karo,bursary_scholarship,SVC020,1.0,manual
+INT084,luo,Kony mar fee mar sikul,bursary_scholarship,SVC020,1.0,manual
+INT085,en,Report crime,security_issue,SVC021,1.0,manual
+INT086,en,Theft report,security_issue,SVC021,1.0,manual
+INT087,en,Security problem,security_issue,SVC021,0.9,manual
+INT088,sw,Ripoti uhalifu,security_issue,SVC021,1.0,manual
+INT089,sw,Wizi,security_issue,SVC021,1.0,manual
+INT090,luo,Ripot kuo,security_issue,SVC021,1.0,manual
+INT091,en,Hello,greeting,SVC029,1.0,manual
+INT092,en,Hi there,greeting,SVC029,1.0,manual
+INT093,en,Good morning,greeting,SVC029,1.0,manual
+INT094,sw,Habari,greeting,SVC029,1.0,manual
+INT095,sw,Jambo,greeting,SVC029,1.0,manual
+INT096,sw,Mambo,greeting,SVC029,1.0,manual
+INT097,luo,Oyawore,greeting,SVC029,1.0,manual
+INT098,luo,Misawa,greeting,SVC029,1.0,manual
+INT099,kikuyu,Wega,greeting,SVC029,1.0,manual
+INT100,luhya,Murembe,greeting,SVC029,1.0,manual

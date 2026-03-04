@@ -1,0 +1,51 @@
+payment_id,transaction_ref,payer_phone,payer_name,amount_ksh,service_type,service_description,county,ward,payment_channel,mpesa_ref,bank_ref,timestamp,status,retry_count,error_code,error_message,reconciled,reconciliation_date
+PAY001,TRX-2024-001,254712****45,John Kamau,200,parking,Daily Parking - Kenyatta Avenue,Nairobi,CBD,mpesa,QJK7T9HXYZ,,,2024-01-15 08:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY002,TRX-2024-002,254722****89,Mary Wanjiku,5000,parking,Monthly Parking Pass,Nairobi,CBD,mpesa,RLP8U2ABCD,,,2024-01-15 09:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY003,TRX-2024-003,254733****12,Omondi Trading Ltd,,25000,license,Restaurant Business License,Nairobi,Westlands,bank_transfer,,BNK20240115001,2024-01-15 10:00:00,success,0,,,true,2024-01-16 10:00:00
+PAY004,TRX-2024-004,254711****56,Fatuma Hassan,100,market_fee,Daily Market Stall - Nyali,Mombasa,Nyali,mpesa,MNO3P4EFGH,,,2024-01-15 06:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY005,TRX-2024-005,254723****90,Peter Ochieng,2500,market_fee,Monthly Market Stall,Mombasa,Likoni,mpesa,QRS5T6IJKL,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY006,TRX-2024-006,254734****23,Kisumu Wholesalers,,50000,license,Wholesale Business License,Kisumu,Kisumu Central,bank_transfer,,BNK20240115002,2024-01-15 11:00:00,success,0,,,true,2024-01-16 10:00:00
+PAY007,TRX-2024-007,254712****67,Grace Akinyi,150,parking,Daily Parking - Kisumu,Kisumu,Kisumu Central,mpesa,TUV7W8MNOP,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY008,TRX-2024-008,254724****01,Nakuru Retail Shop,,15000,license,Single Business Permit,Nakuru,Nakuru Town East,mpesa,WXY9Z1QRST,,,2024-01-15 09:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY009,TRX-2024-009,254713****34,James Kiprotich,500,market_fee,Weekly Market Stall,Nakuru,Nakuru Town West,mpesa,ABC2D3UVWX,,,2024-01-15 06:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY010,TRX-2024-010,254725****68,David Mwangi,12000,land_rates,Annual Land Rates,Kiambu,Ruiru,bank_transfer,,BNK20240115003,2024-01-15 10:30:00,success,0,,,true,2024-01-16 10:00:00
+PAY011,TRX-2024-011,254714****78,Elizabeth Njeri,200,parking,Daily Parking - Thika,Kiambu,Thika,mpesa,DEF4G5YZAB,,,2024-01-15 07:45:00,success,0,,,true,2024-01-15 23:00:00
+PAY012,TRX-2024-012,254726****12,Samuel Mutua,100,parking,Daily Parking - Machakos,Machakos,Machakos Town,mpesa,GHI6J7CDEF,,,2024-01-15 07:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY013,TRX-2024-013,254715****45,Stephen Nyagah,500,market_fee,Weekly Stall - Embu,Embu,Embu Town,mpesa,JKL8M9GHIJ,,,2024-01-15 06:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY014,TRX-2024-014,254727****89,Ruth Muthoni,80,market_fee,Daily Stall - Eldoret,Uasin Gishu,Eldoret North,mpesa,MNO1P2KLMN,,,2024-01-15 06:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY015,TRX-2024-015,254716****23,Michael Kiprop,35000,license,Hotel Business License,Uasin Gishu,Eldoret South,mpesa,QRS3T4OPQR,,,2024-01-15 10:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY016,TRX-2024-016,254728****56,Joseph Wafula,8000,land_rates,Annual Land Rates,Kakamega,Lurambi,mpesa,UVW5X6STUV,,,2024-01-15 11:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY017,TRX-2024-017,254717****90,Sarah Nafula,1800,market_fee,Monthly Market Stall,Kakamega,Mumias,mpesa,YZA7B8WXYZ,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY018,TRX-2024-018,254729****34,Charles Kariuki,45000,license,Supermarket License,Nyeri,Nyeri Town,bank_transfer,,BNK20240115004,2024-01-15 09:00:00,success,0,,,true,2024-01-16 10:00:00
+PAY019,TRX-2024-019,254718****67,Anne Wambui,2500,cess,Agricultural Produce Cess,Nyeri,Mathira,mpesa,CDE9F1ABCD,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY020,TRX-2024-020,254720****01,Francis Mwenda,120,market_fee,Daily Stall - Meru,Meru,Imenti North,mpesa,GHI2J3EFGH,,,2024-01-15 06:45:00,success,0,,,true,2024-01-15 23:00:00
+PAY021,TRX-2024-021,254719****45,Patrick Murimi,5000,cess,Miraa Cess,Meru,Imenti South,mpesa,KLM4N5IJKL,,,2024-01-15 05:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY022,TRX-2024-022,254721****78,George Otieno,3000,fishing_license,Annual Fishing License,Homa Bay,Homa Bay Town,mpesa,OPQ6R7MNOP,,,2024-01-15 06:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY023,TRX-2024-023,254710****12,Alice Adhiambo,500,cess,Fish Cess - Mbita,Homa Bay,Mbita,mpesa,STU8V9QRST,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY024,TRX-2024-024,254722****56,Mohammed Ali,10000,tourism_levy,Beach Operator Levy,Kilifi,Malindi,mpesa,WXY1Z2UVWX,,,2024-01-15 09:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY025,TRX-2024-025,254713****89,Catherine Mwende,100,parking,Daily Parking - Kitui,Kitui,Kitui Central,mpesa,ABC3D4YZAB,,,2024-01-15 08:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY026,TRX-2024-026,254724****23,Daniel Wekesa,100,market_fee,Daily Stall - Bungoma,Bungoma,Kanduyi,mpesa,EFG5H6CDEF,,,2024-01-15 06:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY027,TRX-2024-027,254715****67,Nancy Cherono,100,parking,Daily Parking - Kitale,Trans Nzoia,Kitale Town,mpesa,IJK7L8GHIJ,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY028,TRX-2024-028,254726****01,Timothy Odera,150,market_fee,Daily Stall - Kisii,Kisii,Kisii Central,mpesa,MNO9P1KLMN,,,2024-01-15 06:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY029,TRX-2024-029,254717****34,Esther Auma,2500,fishing_license,Annual Fishing License,Siaya,Siaya Township,mpesa,QRS2T3OPQR,,,2024-01-15 06:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY030,TRX-2024-030,254728****78,Vincent Onyango,100,market_fee,Daily Stall - Migori,Migori,Suna East,mpesa,UVW4X5STUV,,,2024-01-15 06:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY031,TRX-2024-031,254719****12,Susan Kemunto,15000,tourism_levy,Camp Site Levy,Narok,Narok Town,mpesa,YZA6B7WXYZ,,,2024-01-15 09:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY032,TRX-2024-032,254720****45,Ibrahim Hassan,2000,livestock_cess,Cattle Cess,Garissa,Garissa Township,mpesa,CDE8F9ABCD,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY033,TRX-2024-033,254711****89,Halima Abdullahi,3000,livestock_cess,Camel Cess,Wajir,Wajir Township,mpesa,GHI1J2EFGH,,,2024-01-15 06:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY034,TRX-2024-034,254723****23,Abdi Mohammed,8000,cross_border_levy,Import Levy,Mandera,Mandera Township,mpesa,KLM3N4IJKL,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY035,TRX-2024-035,254714****56,Hassan Dida,20000,tourism_levy,Safari Camp Levy,Marsabit,Marsabit Central,bank_transfer,,BNK20240115005,2024-01-15 10:00:00,success,0,,,true,2024-01-16 10:00:00
+PAY036,TRX-2024-036,254725****90,Fatuma Wario,2000,livestock_cess,Cattle Cess,Isiolo,Isiolo Township,mpesa,OPQ5R6MNOP,,,2024-01-15 07:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY037,TRX-2024-037,254716****34,Yusuf Abdi,2000,fishing_license,Lake Turkana License,Turkana,Lodwar,mpesa,STU7V8QRST,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY038,TRX-2024-038,254727****67,Jane Chebet,3000,cess,Maize Cess,Trans Nzoia,Endebess,mpesa,WXY9Z1UVWX,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY039,TRX-2024-039,254718****01,Simon Rotich,100,parking,Daily Parking - Kericho,Kericho,Kericho Town,mpesa,ABC2D3YZAB,,,2024-01-15 08:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY040,TRX-2024-040,254729****45,Mercy Jepkosgei,80,market_fee,Daily Stall - Bomet,Bomet,Bomet Town,mpesa,EFG4H5CDEF,,,2024-01-15 06:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY041,TRX-2024-041,254710****78,Kenneth Korir,100,market_fee,Daily Stall - Nandi,Nandi,Kapsabet,mpesa,IJK6L7GHIJ,,,2024-01-15 06:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY042,TRX-2024-042,254721****12,Christine Jepchirchir,500,cess,Tea Cess,Kericho,Kericho Town,mpesa,MNO8P9KLMN,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY043,TRX-2024-043,254712****56,Richard Kiptoo,100,parking,Daily Parking - Iten,Elgeyo Marakwet,Iten,mpesa,QRS1T2OPQR,,,2024-01-15 08:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY044,TRX-2024-044,254723****89,Caroline Jepkemoi,2500,cess,Wheat Cess,Uasin Gishu,Moiben,mpesa,UVW3X4STUV,,,2024-01-15 07:30:00,success,0,,,true,2024-01-15 23:00:00
+PAY045,TRX-2024-045,254714****23,Wilson Sitienei,100,market_fee,Daily Stall - Baringo,Baringo,Kabarnet,mpesa,YZA5B6WXYZ,,,2024-01-15 06:45:00,success,0,,,true,2024-01-15 23:00:00
+PAY046,TRX-2024-046,254725****67,Janet Chelagat,8000,land_rates,Annual Land Rates,Nandi,Nandi Hills,mpesa,CDE7F8ABCD,,,2024-01-15 10:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY047,TRX-2024-047,254716****01,Robert Kipkirui,15000,license,Pharmacy License,Bomet,Bomet Town,mpesa,GHI9J1EFGH,,,2024-01-15 11:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY048,TRX-2024-048,254727****34,Lucy Jeptoo,100,parking,Daily Parking - West Pokot,West Pokot,Kapenguria,mpesa,KLM2N3IJKL,,,2024-01-15 08:15:00,success,0,,,true,2024-01-15 23:00:00
+PAY049,TRX-2024-049,254718****78,Paul Lokiru,500,livestock_cess,Goat Cess,Turkana,Turkana South,mpesa,OPQ4R5MNOP,,,2024-01-15 07:00:00,success,0,,,true,2024-01-15 23:00:00
+PAY050,TRX-2024-050,254729****12,Emma Lokoloi,1000,livestock_cess,Cattle Cess,Samburu,Maralal,mpesa,STU6V7QRST,,,2024-01-15 07:30:00,success,0,,,true,2024-01-15 23:00:00

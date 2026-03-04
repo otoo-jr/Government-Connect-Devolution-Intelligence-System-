@@ -1,0 +1,25 @@
+sla_id,service_category,priority,response_time_hours,resolution_time_hours,escalation_level_1_hours,escalation_level_2_hours,escalation_level_3_hours,auto_escalate,notification_channel,department_responsible
+SLA001,Parking,normal,instant,instant,1,4,24,false,sms,Revenue
+SLA002,Market Fee,normal,instant,instant,1,4,24,false,sms,Revenue
+SLA003,Business License,normal,24,168,48,96,168,true,sms|email,Revenue
+SLA004,Waste Management,normal,4,24,8,16,24,true,sms,Environment
+SLA005,Waste Management,high,2,12,4,8,12,true,sms|call,Environment
+SLA006,Road Maintenance,normal,8,72,24,48,72,true,sms,Public Works
+SLA007,Road Maintenance,critical,2,24,4,12,24,true,sms|call,Public Works
+SLA008,Infrastructure,normal,4,48,12,24,48,true,sms,Public Works
+SLA009,Water Services,normal,4,24,8,16,24,true,sms,Water
+SLA010,Water Services,critical,1,4,2,3,4,true,sms|call,Water
+SLA011,Health Services,normal,8,48,16,32,48,true,sms,Health
+SLA012,Health Services,critical,1,4,2,3,4,true,sms|call,Health
+SLA013,Emergency,emergency,0.25,1,0.5,0.75,1,true,call|sms,Security
+SLA014,Security,high,1,24,4,12,24,true,sms|call,Security
+SLA015,Security,normal,4,48,12,24,48,true,sms,Security
+SLA016,Education,normal,24,720,168,336,720,true,sms|email,Education
+SLA017,Land Services,normal,24,168,48,96,168,true,sms,Land
+SLA018,Tourism,normal,24,336,72,168,336,true,sms|email,Tourism
+SLA019,Fisheries,normal,24,168,48,96,168,true,sms,Fisheries
+SLA020,General Inquiry,normal,1,4,2,3,4,true,sms,Helpdesk
+SLA021,Tracking,normal,instant,instant,1,2,4,false,sms,Helpdesk
+SLA022,Anti-Corruption,high,4,48,12,24,48,true,sms|email,Security
+SLA023,Agricultural,normal,4,24,8,16,24,true,sms,Agriculture
+SLA024,Trade,normal,24,168,48,96,168,true,sms|email,Trade

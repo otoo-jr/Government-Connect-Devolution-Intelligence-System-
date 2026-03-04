@@ -1,0 +1,43 @@
+export const DATASET_FILES = {
+  ADMINISTRATIVE_GOVERNANCE: 'administrative_governance.csv',
+  AI_INTERACTION_LOGS: 'ai_interaction_logs.csv',
+  CITIZEN_SERVICE_REQUESTS: 'citizen_service_requests.csv',
+  COUNTY_REVENUE: 'county_revenue.csv',
+  HISTORICAL_CASES: 'historical_cases.csv',
+  INFRASTRUCTURE_PUBLIC_WORKS: 'infrastructure_public_works.csv',
+  INTENT_TRAINING_CORPUS: 'intent_training_corpus.csv',
+  KNOWLEDGE_BASE: 'knowledge_base.csv',
+  PAYMENT_RECONCILIATION: 'payment_reconciliation.csv',
+  PAYMENT_TRANSACTIONS: 'payment_transactions.csv',
+  REVENUE_TARIFFS: 'revenue_tariffs.csv',
+  SECURITY_INCIDENTS: 'security_incidents.csv',
+  SERVICE_CATALOG: 'service_catalog.csv',
+  SERVICE_DELIVERY_PERFORMANCE: 'service_delivery_performance.csv',
+  SLA_WORKFLOW_RULES: 'sla_workflow_rules.csv',
+  SOCIOECONOMIC_DEMOGRAPHICS: 'socioeconomic_demographics.csv',
+  SYSTEM_AUDIT_LOGS: 'system_audit_logs.csv',
+  WARD_BOUNDARIES: 'ward_boundaries.csv',
+} as const;
+
+export type DatasetName = keyof typeof DATASET_FILES;
+
+export const DATASET_DESCRIPTIONS = {
+  ADMINISTRATIVE_GOVERNANCE: 'Departments, wards, service ownership, staff assignments',
+  AI_INTERACTION_LOGS: 'Conversation logs, intents, response accuracy for AI improvement',
+  CITIZEN_SERVICE_REQUESTS: 'Complaints, service requests, feedback, follow-ups',
+  COUNTY_REVENUE: 'Parking fees, permits, licenses, market fees, local taxes',
+  HISTORICAL_CASES: 'Past requests with resolution times and outcomes for ML training',
+  INFRASTRUCTURE_PUBLIC_WORKS: 'Roads, water systems, public facilities issues',
+  INTENT_TRAINING_CORPUS: 'Multilingual phrases for intent classification training',
+  KNOWLEDGE_BASE: 'FAQs, service requirements, office hours, contact points',
+  PAYMENT_RECONCILIATION: 'M-Pesa logs with internal records and reconciliation status',
+  PAYMENT_TRANSACTIONS: 'Payment timestamps, amounts, locations, service type',
+  REVENUE_TARIFFS: 'Official fee tables for parking, market fees, permits, licenses',
+  SECURITY_INCIDENTS: 'Crime reports, safety complaints, emergency alerts',
+  SERVICE_CATALOG: 'Structured list of services per department',
+  SERVICE_DELIVERY_PERFORMANCE: 'Resolution times, SLA compliance, backlog volumes',
+  SLA_WORKFLOW_RULES: 'Expected timelines, escalation rules, priority definitions',
+  SOCIOECONOMIC_DEMOGRAPHICS: 'Population, ward profiles, economic activity indicators',
+  SYSTEM_AUDIT_LOGS: 'User actions, access logs, workflow history',
+  WARD_BOUNDARIES: 'Ward/sub-county boundaries, codes, population data',
+} as const;

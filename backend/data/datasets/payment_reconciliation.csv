@@ -1,0 +1,41 @@
+reconciliation_id,transaction_id,county,payment_method,mpesa_reference,bank_reference,amount_expected,amount_received,variance,reconciliation_status,transaction_date,reconciliation_date,reconciled_by,notes
+REC001,TRX001,Nairobi,mpesa,QKJ23HF456,N/A,200,200,0,matched,2024-01-15 08:30:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC002,TRX002,Nairobi,mpesa,QKJ24HF789,N/A,5000,5000,0,matched,2024-01-15 09:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC003,TRX003,Nairobi,bank_transfer,N/A,BNK20240115001,25000,25000,0,matched,2024-01-15 10:00:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC004,TRX004,Mombasa,cash,N/A,N/A,100,100,0,matched,2024-01-15 06:00:00,2024-01-15 18:00:00,COL003,Cash collection verified
+REC005,TRX005,Mombasa,mpesa,QKJ25HF321,N/A,2500,2500,0,matched,2024-01-15 07:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC006,TRX006,Kisumu,bank_transfer,N/A,BNK20240115002,50000,50000,0,matched,2024-01-15 11:00:00,2024-01-16 10:00:00,FIN002,Manual bank reconciliation
+REC007,TRX007,Kisumu,mpesa,QKJ26HF654,N/A,150,150,0,matched,2024-01-15 08:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC008,TRX008,Nakuru,mpesa,QKJ27HF987,N/A,15000,15000,0,matched,2024-01-15 09:30:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC009,TRX009,Nakuru,cash,N/A,N/A,500,450,-50,variance,2024-01-15 06:30:00,2024-01-15 18:00:00,AUD001,Under investigation - short collection
+REC010,TRX010,Kiambu,bank_transfer,N/A,BNK20240115003,12000,12000,0,matched,2024-01-15 10:30:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC011,TRX011,Kiambu,bank_transfer,N/A,BNK20240115004,100000,100000,0,matched,2024-01-15 11:30:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC012,TRX012,Machakos,mpesa,QKJ28HF111,N/A,100,100,0,matched,2024-01-15 07:30:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC013,TRX013,Machakos,bank_transfer,N/A,BNK20240115005,75000,75000,0,matched,2024-01-15 12:00:00,2024-01-16 10:00:00,FIN002,Manual bank reconciliation
+REC014,TRX014,Uasin Gishu,cash,N/A,N/A,80,80,0,matched,2024-01-15 06:15:00,2024-01-15 18:00:00,COL008,Cash collection verified
+REC015,TRX015,Uasin Gishu,mpesa,QKJ29HF222,N/A,35000,35000,0,matched,2024-01-15 10:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC016,TRX016,Kakamega,mpesa,QKJ30HF333,N/A,8000,8000,0,matched,2024-01-15 11:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC017,TRX017,Kakamega,cash,N/A,N/A,1800,1800,0,matched,2024-01-15 07:00:00,2024-01-15 18:00:00,COL009,Cash collection verified
+REC018,TRX018,Nyeri,bank_transfer,N/A,BNK20240115006,45000,45000,0,matched,2024-01-15 09:00:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC019,TRX019,Nyeri,cash,N/A,N/A,2500,2500,0,matched,2024-01-15 08:00:00,2024-01-15 18:00:00,COL010,Cash collection verified
+REC020,TRX020,Meru,mpesa,QKJ31HF444,N/A,120,120,0,matched,2024-01-15 06:45:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC021,TRX021,Meru,cash,N/A,N/A,5000,4500,-500,variance,2024-01-15 05:00:00,2024-01-15 18:00:00,AUD001,Under investigation - collector questioned
+REC022,TRX022,Homa Bay,mpesa,QKJ32HF555,N/A,3000,3000,0,matched,2024-01-15 06:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC023,TRX023,Homa Bay,cash,N/A,N/A,500,500,0,matched,2024-01-15 07:00:00,2024-01-15 18:00:00,COL012,Cash collection verified
+REC024,TRX024,Kilifi,mpesa,QKJ33HF666,N/A,10000,10000,0,matched,2024-01-15 09:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC025,TRX025,Kilifi,bank_transfer,N/A,BNK20240115007,20000,20000,0,matched,2024-01-15 10:00:00,2024-01-16 10:00:00,FIN002,Manual bank reconciliation
+REC026,TRX026,Bungoma,cash,N/A,N/A,100,100,0,matched,2024-01-15 06:30:00,2024-01-15 18:00:00,COL014,Cash collection verified
+REC027,TRX027,Bungoma,bank_transfer,N/A,BNK20240115008,200000,200000,0,matched,2024-01-15 11:00:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC028,TRX028,Trans Nzoia,mpesa,QKJ34HF777,N/A,100,100,0,matched,2024-01-15 08:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC029,TRX029,Trans Nzoia,cash,N/A,N/A,3000,2800,-200,variance,2024-01-15 07:00:00,2024-01-15 18:00:00,AUD001,Short collection - staff warning issued
+REC030,TRX030,Nairobi,bank_transfer,N/A,BNK20240115009,150000,150000,0,matched,2024-01-15 12:00:00,2024-01-16 10:00:00,FIN001,Manual bank reconciliation
+REC031,TRX031,Kisii,mpesa,QKJ35HF888,N/A,150,150,0,matched,2024-01-15 06:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC032,TRX032,Kisii,cash,N/A,N/A,1500,1500,0,matched,2024-01-15 07:30:00,2024-01-15 18:00:00,COL016,Cash collection verified
+REC033,TRX033,Siaya,mpesa,QKJ36HF999,N/A,2500,2500,0,matched,2024-01-15 06:15:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC034,TRX034,Siaya,cash,N/A,N/A,400,400,0,matched,2024-01-15 07:00:00,2024-01-15 18:00:00,COL017,Cash collection verified
+REC035,TRX035,Migori,cash,N/A,N/A,100,100,0,matched,2024-01-15 06:30:00,2024-01-15 18:00:00,COL018,Cash collection verified
+REC036,TRX036,Migori,bank_transfer,N/A,BNK20240115010,50000,50000,0,matched,2024-01-15 10:00:00,2024-01-16 10:00:00,FIN002,Manual bank reconciliation
+REC037,TRX037,Narok,mpesa,QKJ37HF000,N/A,15000,15000,0,matched,2024-01-15 09:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC038,TRX038,Narok,cash,N/A,N/A,2000,2000,0,matched,2024-01-15 08:00:00,2024-01-15 18:00:00,COL019,Cash collection verified
+REC039,TRX039,Garissa,mpesa,QKJ38HF001,N/A,3000,3000,0,matched,2024-01-15 07:00:00,2024-01-15 23:00:00,SYS_AUTO,Auto-reconciled
+REC040,TRX040,Garissa,cash,N/A,N/A,8000,7500,-500,variance,2024-01-15 10:00:00,2024-01-15 18:00:00,AUD002,Anomaly flagged for investigation

@@ -1,0 +1,41 @@
+log_id,timestamp,user_id,user_type,user_role,county,action_type,resource_type,resource_id,action_description,ip_address,device_type,browser,session_id,status,error_message,data_before,data_after,affected_records,execution_time_ms,risk_level
+LOG001,2024-01-15 08:00:00,USR001,staff,officer,Nairobi,LOGIN,session,SES001,User login successful,192.168.1.100,mobile,app_v2.1,SES001,success,,,,,120,low
+LOG002,2024-01-15 08:05:00,USR001,staff,officer,Nairobi,VIEW,request,REQ001,Viewed citizen request details,192.168.1.100,mobile,app_v2.1,SES001,success,,,,,85,low
+LOG003,2024-01-15 08:10:00,USR001,staff,officer,Nairobi,UPDATE,request,REQ001,Updated request status to in_progress,192.168.1.100,mobile,app_v2.1,SES001,success,,status:pending,status:in_progress,1,150,low
+LOG004,2024-01-15 08:15:00,ADM001,staff,admin,Nairobi,CREATE,user,USR050,Created new officer account,10.0.0.50,desktop,Chrome 120,SES002,success,,,full_user_object,1,280,medium
+LOG005,2024-01-15 08:20:00,ADM001,staff,admin,Nairobi,UPDATE,user,USR025,Modified user permissions,10.0.0.50,desktop,Chrome 120,SES002,success,,role:officer,role:senior_officer,1,165,high
+LOG006,2024-01-15 08:25:00,GOV001,staff,governor,Kisumu,VIEW,dashboard,DASH001,Accessed governor dashboard,10.0.1.100,desktop,Safari 17,SES003,success,,,,,95,low
+LOG007,2024-01-15 08:30:00,GOV001,staff,governor,Kisumu,EXPORT,report,RPT001,Exported monthly performance report,10.0.1.100,desktop,Safari 17,SES003,success,,,report_pdf,1,2500,medium
+LOG008,2024-01-15 08:35:00,USR002,citizen,citizen,Mombasa,CREATE,request,REQ050,Submitted new service request,41.89.100.50,mobile,app_v2.1,SES004,success,,,full_request_object,1,320,low
+LOG009,2024-01-15 08:40:00,USR002,citizen,citizen,Mombasa,PAYMENT,transaction,TRX050,Initiated parking payment,41.89.100.50,mobile,app_v2.1,SES004,success,,,payment_details,1,1850,medium
+LOG010,2024-01-15 08:45:00,USR003,citizen,citizen,Nakuru,LOGIN,session,SES005,User login failed - invalid password,196.201.50.100,mobile,app_v2.1,,failed,Invalid credentials,,,3,80,medium
+LOG011,2024-01-15 08:50:00,SUPER001,staff,super_admin,National,VIEW,analytics,ANA001,Accessed national analytics dashboard,10.0.0.1,desktop,Chrome 120,SES006,success,,,,,150,low
+LOG012,2024-01-15 08:55:00,SUPER001,staff,super_admin,National,GENERATE,report,RPT002,Generated national sector report,10.0.0.1,desktop,Chrome 120,SES006,success,,,report_data,47,8500,medium
+LOG013,2024-01-15 09:00:00,ADM002,staff,admin,Mombasa,DELETE,user,USR030,Deactivated user account,10.0.2.50,desktop,Firefox 121,SES007,success,,status:active,status:deactivated,1,180,high
+LOG014,2024-01-15 09:05:00,USR004,staff,officer,Kiambu,UPDATE,request,REQ025,Resolved citizen complaint,192.168.2.100,mobile,app_v2.1,SES008,success,,status:in_progress,status:resolved,1,145,low
+LOG015,2024-01-15 09:10:00,USR004,staff,officer,Kiambu,SEND,sms,SMS001,Sent resolution notification to citizen,192.168.2.100,mobile,app_v2.1,SES008,success,,,sms_details,1,850,low
+LOG016,2024-01-15 09:15:00,AI_SYS,system,ai_agent,National,PROCESS,interaction,AI001,Processed citizen AI interaction,internal,system,ai_engine,,success,,,interaction_log,1,450,low
+LOG017,2024-01-15 09:20:00,AI_SYS,system,ai_agent,National,CLASSIFY,intent,INT001,Classified user intent as parking_payment,internal,system,ai_engine,,success,,,intent_data,1,120,low
+LOG018,2024-01-15 09:25:00,AI_SYS,system,ai_agent,National,DETECT,language,LANG001,Detected language as Dholuo,internal,system,ai_engine,,success,,,language_data,1,85,low
+LOG019,2024-01-15 09:30:00,COL001,staff,collector,Nairobi,CREATE,transaction,TRX051,Recorded cash collection,192.168.3.50,mobile,app_v2.1,SES009,success,,,transaction_details,1,220,medium
+LOG020,2024-01-15 09:35:00,COL001,staff,collector,Nairobi,RECONCILE,batch,BAT001,Reconciled daily collections,192.168.3.50,mobile,app_v2.1,SES009,success,,,reconciliation_data,45,3500,high
+LOG021,2024-01-15 09:40:00,USR005,citizen,citizen,Kakamega,VIEW,status,REQ015,Checked request status,105.163.100.25,mobile,app_v2.1,SES010,success,,,,,75,low
+LOG022,2024-01-15 09:45:00,ADM003,staff,admin,Kisumu,UPLOAD,data,DATA001,Uploaded county performance data,10.0.3.50,desktop,Chrome 120,SES011,success,,,csv_records,250,4200,medium
+LOG023,2024-01-15 09:50:00,ADM003,staff,admin,Kisumu,VALIDATE,data,DATA001,Validated uploaded data,10.0.3.50,desktop,Chrome 120,SES011,success,,,validation_results,250,1800,low
+LOG024,2024-01-15 09:55:00,GOV002,staff,governor,Nakuru,RUN,analysis,ANOM001,Executed anomaly detection analysis,10.0.4.100,desktop,Edge 120,SES012,success,,,analysis_results,1,15000,medium
+LOG025,2024-01-15 10:00:00,GOV002,staff,governor,Nakuru,VIEW,anomalies,ANOM001,Viewed detected anomalies,10.0.4.100,desktop,Edge 120,SES012,success,,,,,120,low
+LOG026,2024-01-15 10:05:00,SUPER001,staff,super_admin,National,UPDATE,config,CFG001,Updated system configuration,10.0.0.1,desktop,Chrome 120,SES006,success,,timeout:30000,timeout:60000,1,95,high
+LOG027,2024-01-15 10:10:00,USR006,citizen,citizen,Homa Bay,PAYMENT,transaction,TRX052,Payment failed - insufficient funds,197.248.50.75,mobile,app_v2.1,SES013,failed,Insufficient M-Pesa balance,,,1,1200,medium
+LOG028,2024-01-15 10:15:00,USR006,citizen,citizen,Homa Bay,PAYMENT,transaction,TRX053,Retry payment successful,197.248.50.75,mobile,app_v2.1,SES013,success,,,transaction_details,1,1650,medium
+LOG029,2024-01-15 10:20:00,API_SYS,system,api,National,RECEIVE,webhook,WHK001,Received M-Pesa callback,external,system,mpesa_api,,success,,,callback_data,1,45,low
+LOG030,2024-01-15 10:25:00,API_SYS,system,api,National,UPDATE,transaction,TRX053,Updated transaction status from callback,internal,system,mpesa_api,,success,,status:pending,status:completed,1,85,low
+LOG031,2024-01-15 10:30:00,USR007,staff,officer,Garissa,LOGIN,session,SES014,User login from new device,41.90.200.100,mobile,app_v2.1,SES014,success,,,,,130,medium
+LOG032,2024-01-15 10:35:00,SECURITY,system,security,National,ALERT,security,SEC001,Detected multiple failed login attempts,internal,system,security_monitor,,alert,Potential brute force attack,,,5,25,critical
+LOG033,2024-01-15 10:40:00,SECURITY,system,security,National,BLOCK,ip,IP001,Blocked suspicious IP address,internal,system,security_monitor,,success,,status:allowed,status:blocked,1,15,high
+LOG034,2024-01-15 10:45:00,ADM001,staff,admin,Nairobi,BACKUP,database,BAK001,Initiated scheduled database backup,10.0.0.50,desktop,Chrome 120,SES002,success,,,backup_metadata,1,45000,high
+LOG035,2024-01-15 10:50:00,USR008,staff,officer,Turkana,ESCALATE,request,REQ040,Escalated critical water issue,192.168.5.100,mobile,app_v2.1,SES015,success,,priority:high,priority:critical,1,165,medium
+LOG036,2024-01-15 10:55:00,NOTIFY,system,notification,National,SEND,notification,NOT001,Sent escalation notification to governor,internal,system,notification_service,,success,,,notification_details,1,320,low
+LOG037,2024-01-15 11:00:00,GOV003,staff,governor,Turkana,VIEW,escalation,REQ040,Viewed escalated request,10.0.5.100,desktop,Safari 17,SES016,success,,,,,85,low
+LOG038,2024-01-15 11:05:00,GOV003,staff,governor,Turkana,ASSIGN,request,REQ040,Assigned emergency response team,10.0.5.100,desktop,Safari 17,SES016,success,,assigned_to:null,assigned_to:TEAM_EMERGENCY,1,145,medium
+LOG039,2024-01-15 11:10:00,CRON,system,scheduler,National,RUN,job,JOB001,Executed daily analytics aggregation,internal,system,cron_service,,success,,,aggregation_results,47,28000,low
+LOG040,2024-01-15 11:15:00,CRON,system,scheduler,National,RUN,job,JOB002,Executed SLA compliance check,internal,system,cron_service,,success,,,compliance_results,1250,12000,low

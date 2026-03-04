@@ -1,0 +1,4 @@
+document_id,title,type,file_path,uploaded_by,upload_date,file_size_kb,description
+DOC001,Service Guidelines,policy,/docs/guidelines.pdf,Admin,2024-01-10,256,Official service delivery guidelines
+DOC002,Annual Report 2023,report,/docs/annual_2023.pdf,Director,2024-01-05,1024,Yearly performance report
+DOC003,Citizen Charter,charter,/docs/charter.pdf,Admin,2024-01-01,128,Service commitment charter

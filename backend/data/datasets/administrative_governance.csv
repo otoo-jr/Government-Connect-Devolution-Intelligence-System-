@@ -1,0 +1,41 @@
+entity_id,entity_type,name,parent_id,county,region,population,area_sq_km,headquarters,governor,deputy_governor,county_secretary,total_staff,total_departments,budget_allocation_ksh,status,established_date
+ENT001,county,Nairobi,national,Nairobi,Central,4397073,696,Nairobi,Johnson Sakaja,James Gathua,Patrick Analo,15420,14,42500000000,active,2013-03-04
+ENT002,county,Mombasa,national,Mombasa,Coastal,1208333,230,Mombasa,Abdulswamad Nassir,Francis Thoya,Joab Tumbo,8750,12,18500000000,active,2013-03-04
+ENT003,county,Kisumu,national,Kisumu,Western,1155574,2086,Kisumu,Anyang Nyong'o,Mathews Owili,Godfrey Kigochi,7200,11,15200000000,active,2013-03-04
+ENT004,county,Nakuru,national,Nakuru,Rift Valley,2162202,7495,Nakuru,Susan Kihika,David Kones,Samuel Mwaura,9100,12,21000000000,active,2013-03-04
+ENT005,county,Kiambu,national,Kiambu,Central,2417735,2543,Kiambu,Kimani Wamatangi,Isaac Gathogo,John Mwangi,8900,11,19500000000,active,2013-03-04
+ENT006,county,Machakos,national,Machakos,Eastern,1421932,6208,Machakos,Wavinya Ndeti,Francis Mwangangi,Bernard Kilonzi,6800,10,14200000000,active,2013-03-04
+ENT007,county,Uasin Gishu,national,Uasin Gishu,Rift Valley,1163186,3345,Eldoret,Jonathan Bii,John Barorot,Joseph Koech,5400,10,12800000000,active,2013-03-04
+ENT008,county,Kakamega,national,Kakamega,Western,1867579,3051,Kakamega,Fernandes Barasa,Ayub Savula,Ahmed Muktar,7100,11,16500000000,active,2013-03-04
+ENT009,county,Nyeri,national,Nyeri,Central,759164,3337,Nyeri,Mutahi Kahiga,David Kiragu,Benjamin Gachichio,4200,9,9800000000,active,2013-03-04
+ENT010,county,Meru,national,Meru,Eastern,1545714,6936,Meru,Kawira Mwangaza,Isaac M'Ethingia,Joseph Ntoruru,5600,10,13500000000,active,2013-03-04
+ENT011,county,Homa Bay,national,Homa Bay,Western,1131950,3183,Homa Bay,Gladys Wanga,Joseph Magwanga,Thomas Ongoro,4800,9,11200000000,active,2013-03-04
+ENT012,county,Kilifi,national,Kilifi,Coastal,1453787,12609,Kilifi,Gideon Mung'aro,Flora Chibule,Jared Nyawara,5200,10,12500000000,active,2013-03-04
+ENT013,county,Bungoma,national,Bungoma,Western,1670570,3032,Bungoma,Kenneth Lusaka,Joseph Mulati,Charles Sikulu,6000,10,14800000000,active,2013-03-04
+ENT014,county,Trans Nzoia,national,Trans Nzoia,Rift Valley,990341,2495,Kitale,George Natembeya,Stanley Tarus,Patrick Chemos,4500,9,10500000000,active,2013-03-04
+ENT015,county,Kisii,national,Kisii,Western,1266860,1317,Kisii,Simba Arati,Robert Monda,Mary Moraa,5800,10,13200000000,active,2013-03-04
+ENT016,county,Siaya,national,Siaya,Western,993183,2530,Siaya,James Orengo,William Oduol,Owuor Onyango,4600,9,10800000000,active,2013-03-04
+ENT017,county,Migori,national,Migori,Western,1116436,2596,Migori,Ochilo Ayacko,Mahad Awad,Samuel Akello,4700,9,11000000000,active,2013-03-04
+ENT018,county,Narok,national,Narok,Rift Valley,1157873,17933,Narok,Patrick Ntutu,Robert Kosgey,Timothy Sunkuli,4900,9,11500000000,active,2013-03-04
+ENT019,county,Garissa,national,Garissa,North Eastern,841353,45720,Garissa,Nathif Jama,Abdi Ahmed,Hassan Ibrahim,3200,8,8500000000,active,2013-03-04
+ENT020,county,Turkana,national,Turkana,Rift Valley,926976,68680,Lodwar,Jeremiah Lomorukai,John Erus,Peter Lochakapong,3500,8,9200000000,active,2013-03-04
+ENT021,county,Wajir,national,Wajir,North Eastern,781263,56685,Wajir,Ahmed Abdullahi,Ibrahim Yusuf,Mohamed Diriye,2800,7,7800000000,active,2013-03-04
+ENT022,county,Mandera,national,Mandera,North Eastern,867457,25991,Mandera,Mohamed Adan,Bashir Abdullahi,Aden Mohamed,2600,7,7500000000,active,2013-03-04
+ENT023,county,Marsabit,national,Marsabit,Eastern,459785,66923,Marsabit,Mohamud Ali,Solomon Gubo,Abdirashid Abdinoor,2200,7,6800000000,active,2013-03-04
+ENT024,county,Isiolo,national,Isiolo,Eastern,268002,25700,Isiolo,Abdi Guyo,James Lowasa,Ahmed Galgalo,1800,7,5500000000,active,2013-03-04
+ENT025,county,Tharaka Nithi,national,Tharaka Nithi,Eastern,393177,2662,Chuka,Muthomi Njuki,Francis Kagwima,Edwin Mwiti,3100,8,7200000000,active,2013-03-04
+ENT026,county,Embu,national,Embu,Eastern,608599,2818,Embu,Cecily Mbarire,Muriuki Njagi,Leonard Ndwiga,3600,8,8200000000,active,2013-03-04
+ENT027,county,Kitui,national,Kitui,Eastern,1136187,30496,Kitui,Julius Malombe,Augustine Kanani,Patrick Muthui,4400,9,10200000000,active,2013-03-04
+ENT028,county,Makueni,national,Makueni,Eastern,987653,8008,Wote,Mutula Kilonzo Jr,Lucy Mulili,Michael Muthoka,4100,9,9600000000,active,2013-03-04
+ENT029,county,Nyandarua,national,Nyandarua,Central,638289,3107,Ol Kalou,Moses Badilisha,Kieru Wambui,Patrick Kamau,3400,8,7800000000,active,2013-03-04
+ENT030,county,Laikipia,national,Laikipia,Rift Valley,518560,9462,Nanyuki,Joshua Irungu,Jane Wanjuki,Francis Mwangi,3000,8,7400000000,active,2013-03-04
+DEP001,department,Health,ENT001,Nairobi,Central,,,City Hall,,,Dr. Peter Kimeu,1850,5,8500000000,active,2013-03-04
+DEP002,department,Water and Sanitation,ENT001,Nairobi,Central,,,City Hall,,,Eng. Francis Mwangi,1200,4,5200000000,active,2013-03-04
+DEP003,department,Roads and Infrastructure,ENT001,Nairobi,Central,,,City Hall,,,Eng. David Kariuki,1500,6,7800000000,active,2013-03-04
+DEP004,department,Education,ENT001,Nairobi,Central,,,City Hall,,,Dr. Agnes Wanjiru,980,4,4500000000,active,2013-03-04
+DEP005,department,Revenue,ENT001,Nairobi,Central,,,City Hall,,,James Otieno,850,3,2100000000,active,2013-03-04
+DEP006,department,Environment,ENT001,Nairobi,Central,,,City Hall,,,Dr. Sarah Kamau,620,3,2800000000,active,2013-03-04
+DEP007,department,Health,ENT002,Mombasa,Coastal,,,Treasury Square,,,Dr. Fatuma Ahmed,1100,4,3800000000,active,2013-03-04
+DEP008,department,Water and Sanitation,ENT002,Mombasa,Coastal,,,Treasury Square,,,Eng. Hassan Omar,720,3,2400000000,active,2013-03-04
+DEP009,department,Roads and Infrastructure,ENT002,Mombasa,Coastal,,,Treasury Square,,,Eng. Mohammed Ali,890,4,3200000000,active,2013-03-04
+DEP010,department,Health,ENT003,Kisumu,Western,,,County HQ,,,Dr. Otieno Ogola,820,4,3200000000,active,2013-03-04

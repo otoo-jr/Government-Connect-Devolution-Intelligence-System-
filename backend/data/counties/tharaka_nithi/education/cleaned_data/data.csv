@@ -1,0 +1,4 @@
+record_id,date,category,description,location,status,priority,response_time_hours,resolution_time_hours,satisfaction_score
+CLN001,2024-01-15,service_request,Processed service request,Ward Center,completed,normal,2,24,4.5
+CLN002,2024-01-16,complaint,Resolved complaint,Market Area,completed,high,1,12,4.0
+CLN003,2024-01-17,inquiry,Information provided,Sub-county HQ,completed,low,0.5,1,5.0

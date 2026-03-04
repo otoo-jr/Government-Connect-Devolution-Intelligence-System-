@@ -1,0 +1,36 @@
+import { Ward } from "../types";
+
+export const WARDS: Ward[] = [
+  { id: "WRD-047-001", name: "Westlands", countyId: "CNT-047" },
+  { id: "WRD-047-002", name: "Dagoretti North", countyId: "CNT-047" },
+  { id: "WRD-047-003", name: "Dagoretti South", countyId: "CNT-047" },
+  { id: "WRD-047-004", name: "Langata", countyId: "CNT-047" },
+  { id: "WRD-047-005", name: "Kibra", countyId: "CNT-047" },
+  { id: "WRD-047-006", name: "Roysambu", countyId: "CNT-047" },
+  { id: "WRD-047-007", name: "Kasarani", countyId: "CNT-047" },
+  { id: "WRD-047-008", name: "Ruaraka", countyId: "CNT-047" },
+  { id: "WRD-047-009", name: "Embakasi South", countyId: "CNT-047" },
+  { id: "WRD-047-010", name: "Embakasi North", countyId: "CNT-047" },
+  { id: "WRD-047-011", name: "Embakasi Central", countyId: "CNT-047" },
+  { id: "WRD-047-012", name: "Embakasi East", countyId: "CNT-047" },
+  { id: "WRD-047-013", name: "Embakasi West", countyId: "CNT-047" },
+  { id: "WRD-047-014", name: "Makadara", countyId: "CNT-047" },
+  { id: "WRD-047-015", name: "Kamukunji", countyId: "CNT-047" },
+  { id: "WRD-047-016", name: "Starehe", countyId: "CNT-047" },
+  { id: "WRD-047-017", name: "Mathare", countyId: "CNT-047" },
+
+  { id: "WRD-001-001", name: "Changamwe", countyId: "CNT-001" },
+  { id: "WRD-001-002", name: "Jomvu", countyId: "CNT-001" },
+  { id: "WRD-001-003", name: "Kisauni", countyId: "CNT-001" },
+  { id: "WRD-001-004", name: "Nyali", countyId: "CNT-001" },
+  { id: "WRD-001-005", name: "Likoni", countyId: "CNT-001" },
+  { id: "WRD-001-006", name: "Mvita", countyId: "CNT-001" },
+
+  { id: "WRD-042-001", name: "Kisumu East", countyId: "CNT-042" },
+  { id: "WRD-042-002", name: "Kisumu West", countyId: "CNT-042" },
+  { id: "WRD-042-003", name: "Kisumu Central", countyId: "CNT-042" },
+  { id: "WRD-042-004", name: "Seme", countyId: "CNT-042" },
+  { id: "WRD-042-005", name: "Nyando", countyId: "CNT-042" },
+  { id: "WRD-042-006", name: "Muhoroni", countyId: "CNT-042" },
+  { id: "WRD-042-007", name: "Nyakach", countyId: "CNT-042" },
+];

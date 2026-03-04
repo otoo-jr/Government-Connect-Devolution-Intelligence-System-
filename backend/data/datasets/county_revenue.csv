@@ -1,0 +1,51 @@
+transaction_id,county,ward,revenue_type,sub_category,amount_ksh,payment_method,payer_id,payer_type,collection_point,collector_id,transaction_date,fiscal_year,quarter,month,status,receipt_number
+TRX001,Nairobi,CBD,Parking,Daily Parking,200,mpesa,PAY001,individual,Kenyatta Avenue,COL001,2024-01-15 08:30:00,2023/2024,Q3,January,completed,RCP001
+TRX002,Nairobi,CBD,Parking,Monthly Parking,5000,mpesa,PAY002,business,Moi Avenue,COL001,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP002
+TRX003,Nairobi,Westlands,Business License,Restaurant,25000,bank_transfer,PAY003,business,Westlands Office,COL002,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP003
+TRX004,Mombasa,Nyali,Market Fee,Daily Stall,100,cash,PAY004,individual,Nyali Market,COL003,2024-01-15 06:00:00,2023/2024,Q3,January,completed,RCP004
+TRX005,Mombasa,Likoni,Market Fee,Monthly Stall,2500,mpesa,PAY005,individual,Likoni Market,COL003,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP005
+TRX006,Kisumu,Kisumu Central,Business License,Wholesale,50000,bank_transfer,PAY006,business,Kisumu HQ,COL004,2024-01-15 11:00:00,2023/2024,Q3,January,completed,RCP006
+TRX007,Kisumu,Kisumu Central,Parking,Daily Parking,150,mpesa,PAY007,individual,Oginga Odinga St,COL004,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP007
+TRX008,Nakuru,Nakuru Town East,Single Business Permit,Retail Shop,15000,mpesa,PAY008,business,Nakuru HQ,COL005,2024-01-15 09:30:00,2023/2024,Q3,January,completed,RCP008
+TRX009,Nakuru,Nakuru Town West,Market Fee,Weekly Stall,500,cash,PAY009,individual,Nakuru Market,COL005,2024-01-15 06:30:00,2023/2024,Q3,January,completed,RCP009
+TRX010,Kiambu,Ruiru,Land Rates,Annual Rates,12000,bank_transfer,PAY010,individual,Ruiru Office,COL006,2024-01-15 10:30:00,2023/2024,Q3,January,completed,RCP010
+TRX011,Kiambu,Thika,Business License,Manufacturing,100000,bank_transfer,PAY011,business,Thika Office,COL006,2024-01-15 11:30:00,2023/2024,Q3,January,completed,RCP011
+TRX012,Machakos,Machakos Town,Parking,Daily Parking,100,mpesa,PAY012,individual,Machakos Town,COL007,2024-01-15 07:30:00,2023/2024,Q3,January,completed,RCP012
+TRX013,Machakos,Athi River,Business License,Industrial,75000,bank_transfer,PAY013,business,Athi River Office,COL007,2024-01-15 12:00:00,2023/2024,Q3,January,completed,RCP013
+TRX014,Uasin Gishu,Eldoret North,Market Fee,Daily Stall,80,cash,PAY014,individual,Eldoret Market,COL008,2024-01-15 06:15:00,2023/2024,Q3,January,completed,RCP014
+TRX015,Uasin Gishu,Eldoret South,Single Business Permit,Hotel,35000,mpesa,PAY015,business,Eldoret HQ,COL008,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP015
+TRX016,Kakamega,Lurambi,Land Rates,Annual Rates,8000,mpesa,PAY016,individual,Kakamega HQ,COL009,2024-01-15 11:00:00,2023/2024,Q3,January,completed,RCP016
+TRX017,Kakamega,Mumias,Market Fee,Monthly Stall,1800,cash,PAY017,individual,Mumias Market,COL009,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP017
+TRX018,Nyeri,Nyeri Town,Business License,Supermarket,45000,bank_transfer,PAY018,business,Nyeri HQ,COL010,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP018
+TRX019,Nyeri,Mathira,Cess,Agricultural Produce,2500,cash,PAY019,individual,Mathira Market,COL010,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP019
+TRX020,Meru,Imenti North,Market Fee,Daily Stall,120,mpesa,PAY020,individual,Meru Market,COL011,2024-01-15 06:45:00,2023/2024,Q3,January,completed,RCP020
+TRX021,Meru,Imenti South,Cess,Miraa,5000,cash,PAY021,individual,Maua Market,COL011,2024-01-15 05:00:00,2023/2024,Q3,January,completed,RCP021
+TRX022,Homa Bay,Homa Bay Town,Fishing License,Annual License,3000,mpesa,PAY022,individual,Homa Bay Beach,COL012,2024-01-15 06:00:00,2023/2024,Q3,January,completed,RCP022
+TRX023,Homa Bay,Mbita,Fish Cess,Daily Cess,500,cash,PAY023,individual,Mbita Landing,COL012,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP023
+TRX024,Kilifi,Malindi,Tourism Levy,Beach Operator,10000,mpesa,PAY024,business,Malindi Office,COL013,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP024
+TRX025,Kilifi,Kilifi Town,Business License,Restaurant,20000,bank_transfer,PAY025,business,Kilifi HQ,COL013,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP025
+TRX026,Bungoma,Kanduyi,Market Fee,Daily Stall,100,cash,PAY026,individual,Bungoma Market,COL014,2024-01-15 06:30:00,2023/2024,Q3,January,completed,RCP026
+TRX027,Bungoma,Webuye,Business License,Sugar Factory,200000,bank_transfer,PAY027,business,Webuye Office,COL014,2024-01-15 11:00:00,2023/2024,Q3,January,completed,RCP027
+TRX028,Trans Nzoia,Kitale Town,Parking,Daily Parking,100,mpesa,PAY028,individual,Kitale Town,COL015,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP028
+TRX029,Trans Nzoia,Endebess,Cess,Maize,3000,cash,PAY029,individual,Endebess Market,COL015,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP029
+TRX030,Nairobi,Industrial Area,Business License,Manufacturing,150000,bank_transfer,PAY030,business,Industrial Area Office,COL001,2024-01-15 12:00:00,2023/2024,Q3,January,completed,RCP030
+TRX031,Kisii,Kisii Central,Market Fee,Daily Stall,150,mpesa,PAY031,individual,Kisii Market,COL016,2024-01-15 06:00:00,2023/2024,Q3,January,completed,RCP031
+TRX032,Kisii,Nyamache,Cess,Banana,1500,cash,PAY032,individual,Nyamache Market,COL016,2024-01-15 07:30:00,2023/2024,Q3,January,completed,RCP032
+TRX033,Siaya,Siaya Township,Fishing License,Annual License,2500,mpesa,PAY033,individual,Siaya Beach,COL017,2024-01-15 06:15:00,2023/2024,Q3,January,completed,RCP033
+TRX034,Siaya,Bondo,Fish Cess,Daily Cess,400,cash,PAY034,individual,Bondo Landing,COL017,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP034
+TRX035,Migori,Suna East,Market Fee,Daily Stall,100,cash,PAY035,individual,Migori Market,COL018,2024-01-15 06:30:00,2023/2024,Q3,January,completed,RCP035
+TRX036,Migori,Kuria West,Gold Mining License,Annual License,50000,bank_transfer,PAY036,business,Migori HQ,COL018,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP036
+TRX037,Narok,Narok Town,Tourism Levy,Camp Site,15000,mpesa,PAY037,business,Narok HQ,COL019,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP037
+TRX038,Narok,Trans Mara,Livestock Cess,Cattle,2000,cash,PAY038,individual,Trans Mara Market,COL019,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP038
+TRX039,Garissa,Garissa Township,Livestock Cess,Camel,3000,mpesa,PAY039,individual,Garissa Market,COL020,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP039
+TRX040,Garissa,Dadaab,Business License,Trading Store,8000,cash,PAY040,business,Dadaab Office,COL020,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP040
+TRX041,Turkana,Lodwar,Fishing License,Lake Turkana,2000,mpesa,PAY041,individual,Lodwar Office,COL021,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP041
+TRX042,Turkana,Turkana South,Livestock Cess,Goat,500,cash,PAY042,individual,Lokichar Market,COL021,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP042
+TRX043,Wajir,Wajir Township,Livestock Cess,Cattle,2500,cash,PAY043,individual,Wajir Market,COL022,2024-01-15 06:30:00,2023/2024,Q3,January,completed,RCP043
+TRX044,Wajir,Habaswein,Business License,Retail Shop,5000,mpesa,PAY044,business,Habaswein Office,COL022,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP044
+TRX045,Mandera,Mandera Township,Cross Border Levy,Import,8000,cash,PAY045,business,Mandera Border,COL023,2024-01-15 08:00:00,2023/2024,Q3,January,completed,RCP045
+TRX046,Mandera,Lafey,Livestock Cess,Camel,3500,cash,PAY046,individual,Lafey Market,COL023,2024-01-15 07:00:00,2023/2024,Q3,January,completed,RCP046
+TRX047,Marsabit,Marsabit Central,Tourism Levy,Safari Camp,20000,bank_transfer,PAY047,business,Marsabit HQ,COL024,2024-01-15 10:00:00,2023/2024,Q3,January,completed,RCP047
+TRX048,Marsabit,Moyale,Cross Border Levy,Import,12000,cash,PAY048,business,Moyale Border,COL024,2024-01-15 09:00:00,2023/2024,Q3,January,completed,RCP048
+TRX049,Isiolo,Isiolo Township,Livestock Cess,Cattle,2000,mpesa,PAY049,individual,Isiolo Market,COL025,2024-01-15 07:30:00,2023/2024,Q3,January,completed,RCP049
+TRX050,Isiolo,Merti,Business License,Veterinary,15000,bank_transfer,PAY050,business,Merti Office,COL025,2024-01-15 11:00:00,2023/2024,Q3,January,completed,RCP050

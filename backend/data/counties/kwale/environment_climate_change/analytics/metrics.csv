@@ -1,0 +1,5 @@
+metric_id,period,metric_name,metric_value,unit,trend,target,variance_percent,notes
+MET001,2024-Q1,total_requests,1250,count,up,1000,25.0,Exceeded target
+MET002,2024-Q1,resolution_rate,87.5,percent,stable,85,2.9,Within SLA
+MET003,2024-Q1,avg_response_time,4.2,hours,down,6,-30.0,Improved performance
+MET004,2024-Q1,citizen_satisfaction,4.3,score,up,4.0,7.5,Positive feedback

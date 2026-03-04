@@ -1,0 +1,41 @@
+ward_id,county_code,county_name,sub_county,ward_name,ward_code,population_2019,area_sq_km,headquarters,latitude,longitude,polling_stations,administrative_units
+WRD001,047,Nairobi,Westlands,Kitisuru,04701,45000,12.5,Kitisuru Shopping Centre,-1.2167,36.7833,8,2
+WRD002,047,Nairobi,Westlands,Parklands/Highridge,04702,78000,8.2,Parklands Police Station,-1.2583,36.8083,12,3
+WRD003,047,Nairobi,Westlands,Karura,04703,52000,15.3,Karura Forest Gate,-1.2333,36.8250,9,2
+WRD004,047,Nairobi,Westlands,Kangemi,04704,98000,5.1,Kangemi Market,-1.2667,36.7417,15,4
+WRD005,047,Nairobi,Westlands,Mountain View,04705,67000,6.8,Mountain View Estate,-1.2750,36.7667,10,3
+WRD006,047,Nairobi,Langata,Karen,04706,35000,42.0,Karen Shopping Centre,-1.3167,36.7083,6,2
+WRD007,047,Nairobi,Langata,Nairobi West,04707,85000,4.5,Nairobi West Estate,-1.3083,36.8167,13,3
+WRD008,047,Nairobi,Langata,Mugumo-ini,04708,72000,8.9,Otiende Estate,-1.3250,36.7833,11,3
+WRD009,047,Nairobi,Langata,South C,04709,55000,5.2,South C Shopping Centre,-1.3167,36.8333,9,2
+WRD010,047,Nairobi,Dagoretti,Kilimani,04710,48000,4.8,Yaya Centre,-1.2917,36.7833,8,2
+WRD011,001,Mombasa,Mvita,Mji wa Kale,00101,65000,3.2,Old Town,-4.0583,39.6750,10,3
+WRD012,001,Mombasa,Mvita,Tudor,00102,78000,4.5,Tudor Estate,-4.0417,39.6583,12,3
+WRD013,001,Mombasa,Nyali,Frere Town,00103,55000,6.8,Frere Town Market,-4.0333,39.6917,9,2
+WRD014,001,Mombasa,Nyali,Ziwa la Ng'ombe,00104,82000,5.1,Ziwa la Ng'ombe,-4.0250,39.7083,13,4
+WRD015,001,Mombasa,Likoni,Mtongwe,00105,95000,12.5,Mtongwe Ferry,-4.0833,39.6583,15,4
+WRD016,042,Kisumu,Kisumu Central,Milimani,04201,42000,8.5,Milimani Estate,-0.1000,34.7500,7,2
+WRD017,042,Kisumu,Kisumu Central,Kondele,04202,125000,4.2,Kondele Market,-0.0833,34.7667,18,5
+WRD018,042,Kisumu,Kisumu Central,Nyalenda A,04203,85000,3.8,Nyalenda Estate,-0.1083,34.7333,13,4
+WRD019,042,Kisumu,Kisumu East,Kajulu,04204,45000,35.2,Kajulu Hills,-0.0500,34.8167,8,3
+WRD020,042,Kisumu,Kisumu West,Kisumu North,04205,68000,28.5,Kisumu Airport,-0.0833,34.7167,11,3
+WRD021,032,Nakuru,Nakuru Town East,Biashara,03201,55000,3.5,Nakuru CBD,-0.2833,36.0667,9,2
+WRD022,032,Nakuru,Nakuru Town East,Kivumbini,03202,72000,5.8,Kivumbini Estate,-0.2917,36.0833,11,3
+WRD023,032,Nakuru,Nakuru Town West,Kaptembwo,03203,95000,4.2,Kaptembwo Market,-0.3000,36.0500,14,4
+WRD024,032,Nakuru,Naivasha,Hells Gate,03204,38000,285.0,Naivasha Town,-0.7167,36.4333,6,2
+WRD025,022,Kiambu,Ruiru,Gitothua,02201,125000,15.8,Ruiru Town,-1.1500,36.9583,18,5
+WRD026,022,Kiambu,Thika,Kamenu,02202,85000,12.5,Thika Town,-1.0333,37.0750,13,4
+WRD027,022,Kiambu,Juja,Juja,02203,145000,8.5,JKUAT,-1.1000,37.0167,20,5
+WRD028,043,Homa Bay,Homa Bay Town,Homa Bay Central,04301,48000,5.2,Homa Bay Town,-0.5167,34.4500,8,2
+WRD029,043,Homa Bay,Homa Bay Town,Homa Bay Arujo,04302,35000,18.5,Arujo Market,-0.5333,34.4667,6,2
+WRD030,043,Homa Bay,Mbita,Mfangano Island,04303,28000,65.0,Mfangano Island,-0.4667,34.0833,5,2
+WRD031,043,Homa Bay,Suba South,Gwassi South,04304,42000,125.0,Gwassi Market,-0.6833,34.1833,7,3
+WRD032,043,Homa Bay,Rangwe,Kochia,04305,55000,85.0,Kochia Centre,-0.4333,34.5667,9,3
+WRD033,041,Siaya,Siaya,Siaya Township,04101,38000,12.5,Siaya Town,-0.0617,34.2883,6,2
+WRD034,041,Siaya,Bondo,Central Sakwa,04102,45000,95.0,Bondo Town,0.0833,34.2667,8,3
+WRD035,044,Migori,Suna East,God Jope,04401,52000,48.0,Migori Town,-1.0500,34.4667,9,3
+WRD036,044,Migori,Kuria West,Bukira East,04402,38000,65.0,Kehancha,-1.0833,34.6167,6,2
+WRD037,007,Garissa,Garissa,Galbet,00701,55000,125.0,Garissa Town,-0.4500,39.6500,9,3
+WRD038,023,Turkana,Turkana Central,Lodwar Township,02301,45000,85.0,Lodwar Town,3.1167,35.6000,8,3
+WRD039,008,Wajir,Wajir East,Township,00801,48000,165.0,Wajir Town,1.7500,40.0500,8,3
+WRD040,009,Mandera,Mandera East,Neboi,00901,42000,185.0,Mandera Town,3.9333,41.8500,7,3

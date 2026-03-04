@@ -1,0 +1,35 @@
+tariff_id,county,revenue_type,sub_category,zone,unit,rate_ksh,penalty_rate_percent,grace_period_days,exemptions,effective_date,status
+TAR001,Nairobi,Parking,Daily,CBD,per_day,200,50,0,None,2024-01-01,active
+TAR002,Nairobi,Parking,Daily,Westlands,per_day,150,50,0,None,2024-01-01,active
+TAR003,Nairobi,Parking,Daily,Industrial Area,per_day,100,50,0,None,2024-01-01,active
+TAR004,Nairobi,Parking,Monthly,CBD,per_month,5000,20,7,Government vehicles,2024-01-01,active
+TAR005,Nairobi,Parking,Monthly,Westlands,per_month,4000,20,7,Government vehicles,2024-01-01,active
+TAR006,Mombasa,Parking,Daily,CBD,per_day,150,50,0,None,2024-01-01,active
+TAR007,Mombasa,Parking,Daily,Nyali,per_day,100,50,0,None,2024-01-01,active
+TAR008,Kisumu,Parking,Daily,CBD,per_day,150,50,0,None,2024-01-01,active
+TAR009,Nakuru,Parking,Daily,CBD,per_day,100,50,0,None,2024-01-01,active
+TAR010,All,Market Fee,Daily Stall,Standard,per_day,100,100,0,None,2024-01-01,active
+TAR011,All,Market Fee,Daily Stall,Premium,per_day,200,100,0,None,2024-01-01,active
+TAR012,All,Market Fee,Monthly Stall,Standard,per_month,2500,20,7,None,2024-01-01,active
+TAR013,All,Market Fee,Monthly Stall,Premium,per_month,5000,20,7,None,2024-01-01,active
+TAR014,All,Business License,Retail Small,All,per_year,10000,25,30,New businesses 1st year,2024-01-01,active
+TAR015,All,Business License,Retail Medium,All,per_year,25000,25,30,None,2024-01-01,active
+TAR016,All,Business License,Retail Large,All,per_year,50000,25,30,None,2024-01-01,active
+TAR017,All,Business License,Restaurant,All,per_year,25000,25,30,None,2024-01-01,active
+TAR018,All,Business License,Hotel,All,per_year,50000,25,30,None,2024-01-01,active
+TAR019,All,Business License,Manufacturing Small,All,per_year,75000,25,30,None,2024-01-01,active
+TAR020,All,Business License,Manufacturing Large,All,per_year,150000,25,30,None,2024-01-01,active
+TAR021,All,Business License,Wholesale,All,per_year,50000,25,30,None,2024-01-01,active
+TAR022,All,Business License,Liquor,All,per_year,50000,50,14,None,2024-01-01,active
+TAR023,All,Business License,Hawker,All,per_year,2000,25,30,Disabled persons,2024-01-01,active
+TAR024,All,Land Rates,Residential,Urban,per_year,0.25_percent_value,20,90,Elderly over 65,2024-01-01,active
+TAR025,All,Land Rates,Commercial,Urban,per_year,0.5_percent_value,20,90,None,2024-01-01,active
+TAR026,Coastal,Tourism Levy,Beach Operator,All,per_year,10000,25,30,None,2024-01-01,active
+TAR027,Coastal,Tourism Levy,Tour Guide,All,per_year,5000,25,30,None,2024-01-01,active
+TAR028,Fishing,Fishing License,Artisanal,All,per_year,3000,25,30,Youth under 25,2024-01-01,active
+TAR029,Fishing,Fishing License,Commercial,All,per_year,25000,25,30,None,2024-01-01,active
+TAR030,All,Cess,Agricultural Produce,All,per_kg,varies,0,0,Subsistence farmers,2024-01-01,active
+TAR031,All,Cess,Livestock Cattle,All,per_head,2000,0,0,None,2024-01-01,active
+TAR032,All,Cess,Livestock Goat,All,per_head,500,0,0,None,2024-01-01,active
+TAR033,Border,Cross Border,Import,All,per_consignment,8000,50,0,None,2024-01-01,active
+TAR034,Border,Cross Border,Export,All,per_consignment,5000,50,0,None,2024-01-01,active

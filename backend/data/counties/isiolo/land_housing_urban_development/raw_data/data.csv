@@ -1,0 +1,4 @@
+record_id,date,category,description,location,status,priority,reporter_phone,assigned_to,created_at
+REC001,2024-01-15,service_request,Initial service request for review,Ward Center,pending,normal,+254700000001,Officer A,2024-01-15T08:00:00Z
+REC002,2024-01-16,complaint,Citizen complaint regarding service delay,Market Area,open,high,+254700000002,Officer B,2024-01-16T09:30:00Z
+REC003,2024-01-17,inquiry,Information request about services,Sub-county HQ,resolved,low,+254700000003,Officer C,2024-01-17T10:15:00Z
